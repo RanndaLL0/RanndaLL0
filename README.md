@@ -1,50 +1,26 @@
-<h1 align="center">Hello, Welcome!</h1>
+# Felipe Ramos
 
-###
+I'm a computer scientist based in São Paulo, Brazil. I like to understand how software works by building small versions of the tools I use, from parsers to databases. My research focuses on probabilistic models for time series.
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="60" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="60" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Fedora-51A2DA?logo=fedora&logoColor=black&style=for-the-badge" height="60" alt="fedora logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black&style=for-the-badge" height="60" alt="c logo"  />
-</div>
+## Selected projects
 
-###
+### [CHIP-8 emulator](https://github.com/RanndaLL0/gb_dump) · C++
 
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=soft&height=100&section=header&reversal=false&text=Frogs%20are%20friends,%20not%20food%F0%9F%90%B8&fontSize=52&fontColor=FFFFFF&fontAlign=50&fontAlignY=70&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=radical"  />
-</div>
+I implemented the instruction cycle, timers, and keypad input. The drawing instruction detects collisions by checking whether drawing a sprite turns off any lit pixels.
 
-###
+### [Time series modeling](https://github.com/RanndaLL0/TCC_Desenvolvimento) · Python, NumPy, PostgreSQL
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=RanndaLL0&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph" /> <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RanndaLL0&radius=16&theme=dracula&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
+For my thesis, I compare Markov chains and hidden Markov models on historical Bitcoin prices. The repository covers data collection, model training, and evaluation on later time periods.
 
-###
+### [Kaleidoscope parser](https://github.com/RanndaLL0/Kaleidoscope) · C
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RanndaLL0/RanndaLL0/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RanndaLL0/RanndaLL0/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/RanndaLL0/RanndaLL0/output/pacman-contribution-graph.svg">
-</picture>
+A work in progress based on LLVM’s Kaleidoscope tutorial. I’m writing the lexer and parser in C to explore how source code becomes an abstract syntax tree.
 
-###
+## More projects
 
-<img align="left" height="200" src="https://i.pinimg.com/originals/44/ca/23/44ca23fd3274c0ac67cc059b54564676.gif"  />
+- **[In-memory database](https://github.com/RanndaLL0/Memory_database)** · A Rust key-value store with a Lua command-line interface.
+- **[TCP chat server](https://github.com/RanndaLL0/Chat-server)** · A Go server that uses goroutines and channels to handle group chats and private messages.
 
-###
+---
 
-<img align="left" height="186" src="https://i.chzbgr.com/full/8564386816/h50C60320/frogs-being-clowns-climbing-onto-each-other-and-falling-off-the-brance"  />
-
-###
+🐸 Frogs are friends, not food.
